@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** |KAVIBHARATHI C | **Reg. No.:** |26019002 |
+| **Name:** |RAGUL B | **Reg. No.:** | 212225240112 |
 |---|---|---|---|
-| **Date:** |20-11-2026 | **Batch / Section:** |2026-AIDS |
+
 
 ---
 
